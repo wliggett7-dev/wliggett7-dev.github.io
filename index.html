@@ -4,18 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>William Liggett</title>
-<meta name="claude:search" content="Personal professional website for William Liggett, a data analyst. A single scrolling page with a hero, about, experience timeline, selected impact, skills, education and credentials, and contact links. Dark navy and teal design with a light mode toggle, also called a portfolio or personal branding site.">
+<meta name="claude:search" content="Personal professional website for William Liggett, a data analyst. A single scrolling page with a hero, about, experience timeline, skills, education and credentials, and contact links. Dark navy and teal design with a light mode toggle, also called a portfolio or personal branding site.">
 <meta name="description" content="William Liggett is a Data Analyst at the Johns Hopkins Applied Physics Laboratory, focused on enterprise data systems, IT service management and operational analytics.">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="William Liggett | Data Analyst at Johns Hopkins APL">
 <meta property="og:description" content="Enterprise data systems, IT service management and operational analytics. Power BI, SQL and ServiceNow.">
-<!--
-  HOW TO EDIT THIS FILE
-  1. Every placeholder has class="ph" and shows with a dotted underline. Search for  class="ph"  to find them.
-  2. Replace the text in [brackets] with your real numbers and details.
-  3. Delete  class="ph"  from that element once it is real. The "Draft" pill in the corner disappears when none are left.
-  4. Colors and fonts live in the :root block just below.
--->
 <script>try{var m=localStorage.getItem("wl-mode");if(m==="light"||m==="dark")document.documentElement.setAttribute("data-mode",m)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +29,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 24px}
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 .eyebrow::before{content:"";width:28px;height:1px;background:var(--accent)}
-.ph{text-decoration:underline dotted var(--faint);text-underline-offset:4px;text-decoration-thickness:1px}
 .sec{padding:112px 0;border-top:1px solid var(--line);scroll-margin-top:64px}
 .sec h2{font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin-top:18px}
 [data-reveal]{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -85,7 +77,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
       <ul class="links" id="links">
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#impact">Impact</a></li>
         <li><a href="#expertise">Expertise</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -176,20 +167,18 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .roles{margin-top:56px}
 .role{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 40px}
 .when{padding-top:3px;font-size:14px;font-weight:500;letter-spacing:.04em;color:var(--faint);font-variant-numeric:tabular-nums}
-.role-body{position:relative;padding:0 0 56px 40px;border-left:1px solid var(--line)}
+.role-body{position:relative;padding:0 0 44px 40px;border-left:1px solid var(--line)}
 .role:last-child .role-body{padding-bottom:0}
 .role-body::before{content:"";position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--faint);transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease}
 .role:hover .role-body::before,.role.current .role-body::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px var(--glow)}
 .role h3{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.2;letter-spacing:-.01em}
 .org{margin-top:6px;font-size:15.5px;color:var(--accent);font-weight:500}
 .place{font-size:14.5px;color:var(--faint)}
-.bullets{margin-top:18px;display:grid;gap:10px;max-width:44em}
-.bullets > li{position:relative;padding-left:22px;font-size:16.5px;line-height:1.6;color:var(--muted)}
-.bullets > li::before{content:"";position:absolute;left:0;top:.78em;width:10px;height:1px;background:var(--accent)}
+.desc{margin-top:14px;font-size:16.5px;line-height:1.6;color:var(--muted);max-width:42em}
 @media (max-width:760px){
   .role{grid-template-columns:minmax(0,1fr)}
   .when{padding:0 0 10px 24px;border-left:1px solid var(--line)}
-  .role-body{padding:0 0 44px 24px}
+  .role-body{padding:0 0 36px 24px}
   .role-body::before{top:-22px}
   .role h3{font-size:23px}
 }
@@ -207,12 +196,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
           <h3>Data Analyst</h3>
           <p class="org">Johns Hopkins Applied Physics Laboratory</p>
           <p class="place">ITSD · Fulton, Maryland · Hybrid</p>
-          <ul class="bullets">
-            <li class="ph">Built [N] Power BI dashboards and semantic models used by [N] teams, cutting reporting turnaround from [X days] to [Y hours].</li>
-            <li class="ph">Delivered ServiceNow solutions that streamlined [process], reducing handling time by [X]%.</li>
-            <li class="ph">Consolidated [N] data sources into one reporting model, giving leadership a single trusted view of [metric].</li>
-            <li class="ph">Partnered with [stakeholder group] to define requirements and ship [solution] in [N] weeks.</li>
-          </ul>
         </div>
       </li>
       <li class="role" data-reveal>
@@ -220,11 +203,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
         <div class="role-body">
           <h3>THRIVE Program</h3>
           <p class="org">Johns Hopkins Applied Physics Laboratory</p>
-          <ul class="bullets">
-            <li class="ph">Rotated through [N] teams in 12 months, delivering [outcome] in each.</li>
-            <li class="ph">Led requirements and delivery for [project], now used by [N] people.</li>
-            <li class="ph">Presented [topic] to [audience], which led to [decision or outcome].</li>
-          </ul>
         </div>
       </li>
       <li class="role" data-reveal>
@@ -232,11 +210,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
         <div class="role-body">
           <h3>Information Technology Intern</h3>
           <p class="org">Johns Hopkins Applied Physics Laboratory</p>
-          <ul class="bullets">
-            <li class="ph">Designed ServiceNow reports and Power BI dashboards that gave [team] visibility into [metric] for the first time.</li>
-            <li class="ph">Reduced the time to answer [recurring question] from [X] to [Y].</li>
-            <li class="ph">Presented findings to [N] client teams, shaping [decision].</li>
-          </ul>
         </div>
       </li>
       <li class="role" data-reveal>
@@ -245,11 +218,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
           <h3>Administrative Assistant, Pathways Internship</h3>
           <p class="org">National Institute of Allergy and Infectious Diseases (NIAID)</p>
           <p class="place">Bethesda, Maryland</p>
-          <ul class="bullets">
-            <li class="ph">Processed [N] grant applications on schedule as part of the federal grants management process.</li>
-            <li>Coordinated with principal investigators and university partners to keep applications moving.</li>
-            <li class="ph">Resolved [N] file distribution issues that were delaying [process].</li>
-          </ul>
+          <p class="desc">Supported the federal grants management process, coordinating with principal investigators and university partners to keep applications moving.</p>
         </div>
       </li>
       <li class="role" data-reveal>
@@ -257,55 +226,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
         <div class="role-body">
           <h3>Component Engineer, Internship</h3>
           <p class="org">Johns Hopkins Applied Physics Laboratory</p>
-          <ul class="bullets">
-            <li class="ph">Reviewed [N] components against [criteria], flagging [N] risks before [milestone].</li>
-            <li class="ph">Built [tool or analysis] that reduced [task] time by [X]%.</li>
-            <li class="ph">Presented findings to [audience].</li>
-          </ul>
         </div>
       </li>
     </ol>
-  </div>
-</section>
-
-<style>
-.impact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:56px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.impact > li{background:var(--bg);padding:32px 26px 34px;display:flex;flex-direction:column;gap:12px;transition:background-color .3s ease}
-.impact > li:hover{background:var(--raise)}
-.figure{font-family:var(--display);font-weight:300;font-size:clamp(40px,4.6vw,56px);line-height:1;letter-spacing:-.02em;color:var(--accent);font-variant-numeric:tabular-nums}
-.impact h3{font-size:16.5px;font-weight:600;line-height:1.35}
-.impact p{font-size:15px;line-height:1.55;color:var(--muted)}
-@media (max-width:980px){.impact{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.impact{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec" id="impact">
-  <div class="wrap">
-    <div data-reveal>
-      <p class="eyebrow">Selected impact</p>
-      <h2>Results worth pointing to.</h2>
-    </div>
-    <ul class="impact" data-reveal>
-      <li>
-        <span class="figure ph">[X]%</span>
-        <h3 class="ph">Faster reporting</h3>
-        <p class="ph">[One sentence: what you built, who used it and what changed.]</p>
-      </li>
-      <li>
-        <span class="figure ph">[N]</span>
-        <h3 class="ph">Teams on one data model</h3>
-        <p class="ph">[One sentence: what was consolidated and why it mattered.]</p>
-      </li>
-      <li>
-        <span class="figure ph">[N] hrs</span>
-        <h3 class="ph">Saved each month</h3>
-        <p class="ph">[One sentence: which manual process was automated.]</p>
-      </li>
-      <li>
-        <span class="figure ph">[N]</span>
-        <h3 class="ph">Stakeholders briefed</h3>
-        <p class="ph">[One sentence: the presentation or analysis and the decision it informed.]</p>
-      </li>
-    </ul>
   </div>
 </section>
 
@@ -413,25 +336,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 @media (max-width:620px){.ways{grid-template-columns:minmax(0,1fr)}}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13.5px;color:var(--faint)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
-.draft{position:fixed;left:16px;bottom:16px;z-index:25;padding:8px 14px;border-radius:999px;background:var(--raise);border:1px dashed var(--faint);font-size:13px;font-weight:500;color:var(--muted)}
-.draft[hidden]{display:none}
 </style>
 <section class="sec contact" id="contact">
   <div class="wrap">
     <div data-reveal>
       <p class="eyebrow">Contact</p>
       <h2>Let's <em>talk.</em></h2>
-      <p class="lede">The fastest way to reach me is a message on LinkedIn. I'm glad to talk analytics, ServiceNow or information systems and AI.</p>
+      <p class="lede">Reach me on LinkedIn or by email. I'm glad to talk analytics, ServiceNow or information systems and AI.</p>
     </div>
     <div class="ways" data-reveal>
       <a class="way" href="https://www.linkedin.com/in/william-liggett" rel="noopener">
         <span class="k">LinkedIn</span>
         <span class="v">linkedin.com/in/william-liggett</span>
       </a>
-      <!-- EDIT: replace both the href and the visible address with your email, then delete class="ph" -->
-      <a class="way" href="mailto:your.email@example.com">
+      <a class="way" href="mailto:wliggett7@gmail.com">
         <span class="k">Email</span>
-        <span class="v ph">your.email@example.com</span>
+        <span class="v">wliggett7@gmail.com</span>
       </a>
     </div>
   </div>
@@ -446,7 +366,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
   </div>
 </footer>
 
-<div class="draft" id="draft" hidden></div>
 
 <script>
 (function(){
@@ -509,10 +428,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
     }
   }
 
-  /* Footer year and the draft pill that counts placeholders still to replace */
   document.getElementById("year").textContent=new Date().getFullYear();
-  var left=document.querySelectorAll(".ph").length,pill=document.getElementById("draft");
-  if(left>0){pill.textContent="Draft · "+left+" placeholders to replace";pill.hidden=false}
 })();
 </script>
 </body>
